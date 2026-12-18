@@ -2,10 +2,6 @@
 
 A simple, responsive web application built to manage student grades easily and efficiently.
 
-## Live Demo
-You can view and test the live project here:  
-**[Student Grade Manager Live](https://yasmeen-ma.github.io/Student-Grade-Manager/)**
-
 ## Features
 * **Add Students:** Easily input student names and scores.
 * **Automatic Grading:** Automatically calculates the grade based on the entered score.
